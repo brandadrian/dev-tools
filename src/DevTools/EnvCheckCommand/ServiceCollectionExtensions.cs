@@ -1,6 +1,7 @@
 namespace DevTools.EnvCheckCommand;
 
 using System.CommandLine;
+using DevTools.EnvCheckCommand.Commands;
 using Microsoft.Extensions.DependencyInjection;
 using Services;
 

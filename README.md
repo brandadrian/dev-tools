@@ -18,6 +18,7 @@ Simple command line application with developer helpers
   - [Uninstall](#uninstall)
 - [Features and examples](#features-and-examples)
   - [env-check](#env-check)
+  - [kube-merge](#kube-merge)
   - [uuid-v4](#uuid-v4)
   - [uuid-v7](#uuid-v7)
   - [snowflake](#snowflake)
@@ -118,6 +119,14 @@ Output:
   Rust            -> Not found
 
 Summary: 6/8 tools installed
+```
+
+### kube-merge
+
+Merges the top-level `.yaml` files in a directory into `~/.kube/config` using `kubectl`. Existing output is backed up first. Files are processed in alphabetical order; for conflicting entries, kubectl gives precedence to the first file.
+
+```bash
+dev-tools kube-merge --config "C:\path\to\kubeconfigs"
 ```
 
 ### uuid-v4
