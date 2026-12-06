@@ -1,4 +1,4 @@
-namespace DevTools.EnvCheckCommand;
+namespace DevTools.EnvCheckCommand.Commands;
 
 using System.CommandLine;
 
